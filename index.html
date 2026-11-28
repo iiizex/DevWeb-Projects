@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="NAOUFAL EL KORAYCHY">
+  <title>Calculator</title>
+  <link href="style.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="calculator">
+
+    <div class="display">
+      <p class="history" id="history"></p>
+      <p class="result" id="result">0</p>
+    </div>
+
+    <div class="buttons">
+      <button class="btn light" data-action="clear">AC</button>
+      <button class="btn light" data-action="delete">&#9003;</button>
+      <button class="btn light" data-action="percent">%</button>
+      <button class="btn operator" data-operator="/">&divide;</button>
+
+      <button class="btn" data-number="7">7</button>
+      <button class="btn" data-number="8">8</button>
+      <button class="btn" data-number="9">9</button>
+      <button class="btn operator" data-operator="*">&times;</button>
+
+      <button class="btn" data-number="4">4</button>
+      <button class="btn" data-number="5">5</button>
+      <button class="btn" data-number="6">6</button>
+      <button class="btn operator" data-operator="-">&minus;</button>
+
+      <button class="btn" data-number="1">1</button>
+      <button class="btn" data-number="2">2</button>
+      <button class="btn" data-number="3">3</button>
+      <button class="btn operator" data-operator="+">+</button>
+
+      <button class="btn zero" data-number="0">0</button>
+      <button class="btn" data-action="decimal">.</button>
+      <button class="btn equal" data-action="equals">=</button>
+    </div>
+
+    <p class="credit">
+      by <a href="https://github.com/iiizex" target="_blank">NAOUFAL EL KORAYCHY</a>
+    </p>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
