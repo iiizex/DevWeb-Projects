@@ -1,0 +1,100 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #0d0a0b;
+  margin: 0;
+  padding: 20px;
+}
+.container {
+  max-width: 450px;
+  background-color: #fbeff1;
+  margin: 30px auto;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 25px rgba(255, 179, 198, 0.45);
+}
+h1 {
+  text-align: center;
+  color: #2b1d21;
+  font-size: 24px;
+  margin-bottom: 25px;
+}
+
+.form-group {
+  margin-bottom: 18px;
+}
+
+label {
+  font-weight: bold;
+  color: #4a3239;
+  font-size: 14px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+select {
+  width: 100%;
+  padding: 12px;
+  margin-top: 6px;
+  border: 1px solid #efc9d2;
+  border-radius: 6px;
+  font-size: 14px;
+  box-sizing: border-box;
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+  accent-color: #c14867;
+  cursor: pointer;
+}
+
+input::placeholder {
+  color: #a58b94;
+  font-style: italic;
+}
+
+button {
+  padding: 12px 20px;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+#btn-submit {
+  background-color: #c14867;
+}
+
+#btn-reset {
+  background-color: #1a1215;
+}
+
+.buttons {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.buttons button {
+  flex: 1;
+}
+
+#btn-submit:hover {
+  background-color: #a63a56;
+}
+
+#btn-reset:hover {
+  background-color: #3a2a2f;
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+input[type="password"]:focus,
+select:focus {
+  border-color: #c14867;
+  outline: 2px solid #ffb3c6;
+  outline-offset: 2px;
+  box-shadow: 0 0 8px rgba(255, 179, 198, 0.6);
+}
